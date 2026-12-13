@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:1a1a2e,50:8b0000,100:ff0000&text=Alberthy%20O%20Ferraz&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Professor%20de%20Inform%C3%A1tica%20%E2%80%A2%20Desenvolvedor%20%E2%80%A2%20Tecnologia&descAlignY=58&descSize=18"/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AlberthyFerraz/AlberthyFerraz/main/foto.png" width="180" alt="Foto de Alberthy O Ferraz" />
+    <img src="https://github.com/user-attachments/assets/SEU-LINK" width="180" alt="Foto de Alberthy O Ferraz" />
 </div>
 
 <div align="center">

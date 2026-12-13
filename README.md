@@ -1,6 +1,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:1a1a2e,50:8b0000,100:ff0000&text=Alberthy%20O%20Ferraz&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Professor%20de%20Inform%C3%A1tica%20%E2%80%A2%20Desenvolvedor%20%E2%80%A2%20Tecnologia&descAlignY=58&descSize=18"/>
 
 <div align="center">
+  <img src="foto.png" width="180" alt="Foto de Alberthy O Ferraz" />
+</div>
+
+<div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF0000&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Alberthy+O+Ferraz!+%F0%9F%91%8B;Professor+de+Inform%C3%A1tica+%F0%9F%91%A8%E2%80%8D%F0%9F%8F%AB;Desenvolvedor+Web+%26+Java;Ensinando+e+aprendendo+tecnologia+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
@@ -28,7 +32,7 @@ Sou **Professor de Informática no SENAI e no SENAC** e trabalho com tecnologia 
 - 👨‍🏫 **Hoje:** Professor de Informática — **SENAI** e **SENAC**
 - 🎓 **Base:** Sistemas de Informação · Técnico em Informática pelo **IFMA – Campus Açailândia**
 - 🏭 **Experiência:** **PCM** (Planejamento e Controle de Manutenção) na **MOLIFER Montagens Industriais** e **Suporte em T.I.**
-- 💻 **Desenvolvo com:** HTML, CSS, JavaScript, TypeScript, Node.js, React Native, Dart, Java, Firebase e Godot
+- 💻 **Desenvolvo com:** HTML, CSS, JavaScript, TypeScript, Node.js, React Native, Dart, Java, Firebase, Godot e Linux
 - 🤝 **Aberto a:** projetos, parcerias, freelas e troca de conhecimento
 - 🎮 **Fora do código:** games, academia 💪, viajar e conhecer histórias novas
 - 📍 Açailândia – MA, Brasil
@@ -90,12 +94,6 @@ Você escreve como fala e o Bill anota, agenda e avisa na hora certa.
   </a>
 </div>
 
----|---|---|
-| [Meu Portfólio](https://github.com/AlberthyFerraz/Meu-portifolio) | Meu site pessoal com projetos e contato | HTML · CSS |
-| [Liga Jovem – Vitrine](https://github.com/AlberthyFerraz/ligajovem_vitrine) | Página vitrine *(descreva em 1 linha)* | HTML · CSS |
-| [Jogo da Forca](https://github.com/AlberthyFerraz/jogo_da_forca001) | Jogo da forca interativo no navegador | JavaScript |
-| [Albt](https://github.com/AlberthyFerraz/Albt) | *(descreva em 1 linha)* | Java |
-
 ---
 
 ## 🛠️ Tecnologias e ferramentas
@@ -114,6 +112,7 @@ Você escreve como fala e o Bill anota, agenda e avisa na hora certa.
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)

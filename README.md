@@ -25,7 +25,7 @@
 
 ---
 
-## 🧑‍💻 Sobre mim
+##  Sobre mim
 
 Sou **Professor de Informática no SENAI e no SENAC** e trabalho com tecnologia no dia a dia: em sala de aula, no suporte e no desenvolvimento. Acredito que a tecnologia tem o poder de transformar a vida das pessoas, e é isso que procuro mostrar aos meus alunos.
 
